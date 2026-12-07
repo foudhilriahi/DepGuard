@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:28:44.623Z",
+  "generatedAt": "2026-12-07T15:18:37.380Z",
   "source": "depguard/scripts/generate-proof.mjs",
   "note": "Real network run using DepGuard core logic (no mocks).",
   "input": {
@@ -64,7 +64,7 @@
           "deprecated": false,
           "hasIssues": true,
           "riskLevel": "LOW",
-          "checkedAt": "2026-12-06T13:28:44.622Z",
+          "checkedAt": "2026-12-07T15:18:37.379Z",
           "fromCache": false
         },
         {
@@ -93,7 +93,7 @@
           "deprecated": false,
           "hasIssues": true,
           "riskLevel": "LOW",
-          "checkedAt": "2026-12-06T13:28:44.623Z",
+          "checkedAt": "2026-12-07T15:18:37.380Z",
           "fromCache": false
         },
         {
@@ -105,7 +105,7 @@
           "deprecated": false,
           "hasIssues": false,
           "riskLevel": "SAFE",
-          "checkedAt": "2026-12-06T13:28:44.623Z",
+          "checkedAt": "2026-12-07T15:18:37.380Z",
           "fromCache": false
         }
       ],
@@ -118,14 +118,14 @@
         "HIGH": 0,
         "CRITICAL": 0
       },
-      "checkedAt": "2026-12-06T13:28:44.623Z"
+      "checkedAt": "2026-12-07T15:18:37.380Z"
     },
     "errors": [],
     "meta": {
       "cachedHits": 0,
       "apiCalls": 4,
-      "durationMs": 629,
-      "generatedAt": "2026-12-06T13:28:44.623Z"
+      "durationMs": 700,
+      "generatedAt": "2026-12-07T15:18:37.380Z"
     }
   }
 }
